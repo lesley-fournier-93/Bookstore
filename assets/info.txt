@@ -1,0 +1,18 @@
+Was die App können muss!
+
+- Like-Funktion
+- Kommentar-Funktion // Kommentar wird angezeigt
+- Bücher müssen angezeigt werden
+- ggf über Local Storage
+
+-- bg-header = rgb(8,33,41)
+
+-- bg- book-main = rgb(8,33,41)
+
+-- book = rgb(8,33,41)
+
+--color-orange-text = rgb(246,92,81)
+
+--schrift = #b4c2c8
+
+--schrift-header = #f4fdff
